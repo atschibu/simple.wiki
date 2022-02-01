@@ -23,4 +23,9 @@ sudo apt-key fingerprint 0EBFCD88
 sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu
 una stable" ### bionic stable" hat una akzeptiert
 
-lsb_release -a -> una
+lsb_release -a -> una   funktioniert nur mit bionic
+
+sudo apt update nochmal
+sudo apt install docker-ce docker-ce-cli containerd.io
+
+
