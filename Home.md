@@ -21,11 +21,12 @@ Even after the successful addition of the key, it’s safe to verify the key. Ru
 sudo apt-key fingerprint 0EBFCD88
 -- In the case of Docker, there are 3 different repositories – “stable” (recommended for everyone), “nightly” or “test”. Let’s configure the “stable” repo.
 sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu
-una stable" ### bionic stable" hat una akzeptiert
+focal stable"
 
-lsb_release -a -> una   funktioniert nur mit bionic
+lsb_release -a -> una   es geht aber um die Paketquellen, die sind von focal <https://linuxmint.com/download_all.php>
 
 sudo apt update nochmal
 sudo apt install docker-ce docker-ce-cli containerd.io
 
-
+newgrp docker
+sudo usermod -aG docker $USER
