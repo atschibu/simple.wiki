@@ -30,3 +30,6 @@ sudo apt install docker-ce docker-ce-cli containerd.io
 
 newgrp docker
 sudo usermod -aG docker $USER
+
+docker auf anderem Linux aus Paketquellen installiert, ganz einfach -> nächstes Mal.
+Nach dem starten des Containers (docker load < gzip) IST automatisch die Datenbank eingerichtet. Wieso eigentlich?
