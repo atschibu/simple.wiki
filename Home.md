@@ -1,6 +1,12 @@
 # Komplette lamp installation auf docker container.
 Anleitung ist für Nico, 
 - .tar Verzeichnis mit Dateien entpacken
+- docker image aus .gzip laden, wo speichere ich die Datei? Wie gross ist sie?
+- docker installation aus repository geht auch
+- eigentlich muss nur die hauptseite geringfügig geändert werden, dafür brauche ich kein lamp.
+  Warum kommt der ganze html-code in eine einzige zeile?
+- wenn der html code übersichtlich wäre, könnte Nioo leicht eine Urlaubsanzeige einfügen und auf den Server hochladen.
+- habe ad hoc geniale Lösung gefunden. mit <!--......-->
 - docker container aus dockerfile selbst generieren,
 - Krankheits- Urlaubsanzeige erstellen und auf Server hochladen,
 Ich mach es jetzt selbst von Anfang an auf beamer neu. Möglichst alle Schritte dokumentieren.
