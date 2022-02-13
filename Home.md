@@ -1,6 +1,7 @@
 # Komplette lamp installation auf docker container.
 Anleitung ist für Nico, 
 - .tar Verzeichnis mit Dateien entpacken
+- Achtung die Dateien in dr-zeitler musste ich erst sudo chmod 777 *.*, sonst keine Übertragung
 - docker image aus .gzip laden, wo speichere ich die Datei? Wie gross ist sie?
 - docker installation aus repository geht auch
 - eigentlich muss nur die hauptseite geringfügig geändert werden, dafür brauche ich kein lamp.
