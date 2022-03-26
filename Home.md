@@ -9,6 +9,8 @@ Anleitung ist für Nico,
 - habe ad hoc geniale Lösung gefunden. mit <!--......-->
 
 sudo usermod -aG docker $USER
+vorher aber eigentlich Create the docker group. sudo groupadd docker
+
 
 docker auf anderem Linux aus Paketquellen installiert, ganz einfach -> nächstes Mal.
 Nach dem starten des Containers (docker load < gzip) IST automatisch die Datenbank eingerichtet. Wieso eigentlich?
